@@ -1,0 +1,5 @@
+{
+  "name": "WriteSmart Kids",
+  "description": "A guided writing and grammar app for Grade 3-5 students, helping them build better ideas and structure based on Cambridge English standards.",
+  "requestFramePermissions": ["microphone"]
+}
